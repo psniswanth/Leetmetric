@@ -1,0 +1,44 @@
+# Progress
+
+Update this file yourself after each session. Tick a checkpoint only after the "Prove" step.
+
+## Checkpoints
+
+- [ ] 0.1 Repo & venv
+- [ ] 0.2 Install & run Python
+- [ ] 0.3 First route
+- [ ] 0.4 Deploy hello
+- [ ] 1.1 Functions, modules, packages
+- [ ] 1.2 Types & dataclasses
+- [ ] 1.3 HTTP basics
+- [ ] 1.4 httpx
+- [ ] 2.1 GraphQL request
+- [ ] 2.2 Parse the response
+- [ ] 2.3 fetch_stats(handle)
+- [ ] 2.4 Mocked tests
+- [ ] 3.1 Schema
+- [ ] 3.2 Insert
+- [ ] 3.3 Read
+- [ ] 3.4 Tests
+- [ ] 3.5 SQLAlchemy (stretch)
+- [ ] 4.1 Wire up /stats
+- [ ] 4.2 Error mapping
+- [ ] 4.3 Tests
+- [ ] 5.1 HTML page
+- [ ] 5.2 Chart
+- [ ] 5.3 Link from API
+- [ ] 6.1 CI
+- [ ] 6.2 Full test run
+- [ ] 6.3 Deploy
+- [ ] 6.4 README
+- [ ] 6.5 Pitch
+
+## Re-solve (redo) list
+
+Problems/concepts you had to look up — revisit from memory in 1 week:
+
+- (none yet)
+
+## Session log
+
+- 2026-12-21 — project scaffolded; mentor rules set; awaiting Checkpoint 0.1.
