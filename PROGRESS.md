@@ -8,7 +8,7 @@ Update this file yourself after each session. Tick a checkpoint only after the "
 - [x] 0.2 Install & run Python
 - [x] 0.3 First route
 - [x] 0.4 Deploy hello
-- [ ] 1.1 Functions, modules, packages
+- [x] 1.1 Functions, modules, packages
 - [ ] 1.2 Types & dataclasses
 - [ ] 1.3 HTTP basics
 - [ ] 1.4 httpx
@@ -37,7 +37,7 @@ Update this file yourself after each session. Tick a checkpoint only after the "
 
 Problems/concepts you had to look up — revisit from memory in 1 week:
 
-- (none yet)
+- `if __name__ == "__main__"` (quotes!) and relative vs absolute imports / `sys.path` (revisit 1 Jan 2027)
 
 ## Session log
 
@@ -46,3 +46,4 @@ Problems/concepts you had to look up — revisit from memory in 1 week:
 - 2026-12-22 — resume edits done (CGPA 9.53, B.Tech name, IITM present, certs removed, hyperlink, internship bullets quantified).
 - 2026-12-25 — 0.1–0.3 ticked. `.venv` has fastapi 0.168.4, httpx 0.29.0, uvicorn 0.58.0, pytest 9.2.0 etc.; venv rebuilt. app/main.py with GET / (currently `{"message":"Hello world!"}`), requirements.txt pinned (65 lines, but UTF-16 — fix to ASCII), app/__init__.py missing. Next: 0.4 deploy hello on Render.
 - 2026-12-25 — 0.4 DONE: live at https://leetmetric-1y5x.onrender.com/ (`{"message":"hello"}`), `/docs` OK. Fixed UTF-16 requirements, ASCII response, app/__init__.py. Render build failed once because Root Directory was wrong; set PYTHON_VERSION=3.13.7.
+- 2026-12-25 — 1.1 DONE: `app/greeting.py` (`greet`, `__main__` guard), `app/main.py` uses greet on `/` and `/greeting/{name}`. Fixed `__main__` quotes, dict-vs-str return. Re-solve: imports/sys.path.
