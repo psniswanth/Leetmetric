@@ -1,2 +1,8 @@
 .env
 .venv/
+
+#caches
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/

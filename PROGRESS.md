@@ -42,3 +42,5 @@ Problems/concepts you had to look up — revisit from memory in 1 week:
 ## Session log
 
 - 2026-12-21 — project scaffolded; mentor rules set; awaiting Checkpoint 0.1.
+- 2026-12-22 — 0.1 done (3 commits: gitignore, requirements, init). 0.2 in progress: 7 packages installed into `.venv` (fastapi 0.168.3, httpx 0.29.0, Jinja2 3.1.6, pytest 9.2.0, pytest-asyncio 1.5.0, respx 0.23.1, uvicorn 0.58.0). Resume work: 7 skills installed globally; resume v3 compiled (1 page) — left here.
+- 2026-12-22 — resume edits done (CGPA 9.53, B.Tech name, IITM present, certs removed, hyperlink, internship bullets quantified).
