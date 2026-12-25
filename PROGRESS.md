@@ -7,7 +7,7 @@ Update this file yourself after each session. Tick a checkpoint only after the "
 - [x] 0.1 Repo & venv
 - [x] 0.2 Install & run Python
 - [x] 0.3 First route
-- [ ] 0.4 Deploy hello
+- [x] 0.4 Deploy hello
 - [ ] 1.1 Functions, modules, packages
 - [ ] 1.2 Types & dataclasses
 - [ ] 1.3 HTTP basics
@@ -45,3 +45,4 @@ Problems/concepts you had to look up — revisit from memory in 1 week:
 - 2026-12-22 — 0.1 done (3 commits: gitignore, requirements, init). 0.2 in progress: 7 packages installed into `.venv` (fastapi 0.168.3, httpx 0.29.0, Jinja2 3.1.6, pytest 9.2.0, pytest-asyncio 1.5.0, respx 0.23.1, uvicorn 0.58.0). Resume work: 7 skills installed globally; resume v3 compiled (1 page) — left here.
 - 2026-12-22 — resume edits done (CGPA 9.53, B.Tech name, IITM present, certs removed, hyperlink, internship bullets quantified).
 - 2026-12-25 — 0.1–0.3 ticked. `.venv` has fastapi 0.168.4, httpx 0.29.0, uvicorn 0.58.0, pytest 9.2.0 etc.; venv rebuilt. app/main.py with GET / (currently `{"message":"Hello world!"}`), requirements.txt pinned (65 lines, but UTF-16 — fix to ASCII), app/__init__.py missing. Next: 0.4 deploy hello on Render.
+- 2026-12-25 — 0.4 DONE: live at https://leetmetric-1y5x.onrender.com/ (`{"message":"hello"}`), `/docs` OK. Fixed UTF-16 requirements, ASCII response, app/__init__.py. Render build failed once because Root Directory was wrong; set PYTHON_VERSION=3.13.7.
